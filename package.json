@@ -1,0 +1,17 @@
+{
+  "name": "lasrp-embeds",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Posts the LASRP info cards (Chain of Command, Departments)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.4.5"
+  }
+}
